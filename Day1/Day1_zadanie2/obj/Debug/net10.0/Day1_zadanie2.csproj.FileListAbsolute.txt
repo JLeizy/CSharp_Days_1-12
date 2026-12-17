@@ -1,0 +1,14 @@
+D:\Лабы Практика\День1\Day1_zadanie2\bin\Debug\net10.0\Day1_zadanie2.exe
+D:\Лабы Практика\День1\Day1_zadanie2\bin\Debug\net10.0\Day1_zadanie2.deps.json
+D:\Лабы Практика\День1\Day1_zadanie2\bin\Debug\net10.0\Day1_zadanie2.runtimeconfig.json
+D:\Лабы Практика\День1\Day1_zadanie2\bin\Debug\net10.0\Day1_zadanie2.dll
+D:\Лабы Практика\День1\Day1_zadanie2\bin\Debug\net10.0\Day1_zadanie2.pdb
+D:\Лабы Практика\День1\Day1_zadanie2\obj\Debug\net10.0\Day1_zadanie2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Лабы Практика\День1\Day1_zadanie2\obj\Debug\net10.0\Day1_zadanie2.AssemblyInfoInputs.cache
+D:\Лабы Практика\День1\Day1_zadanie2\obj\Debug\net10.0\Day1_zadanie2.AssemblyInfo.cs
+D:\Лабы Практика\День1\Day1_zadanie2\obj\Debug\net10.0\Day1_zadanie2.csproj.CoreCompileInputs.cache
+D:\Лабы Практика\День1\Day1_zadanie2\obj\Debug\net10.0\Day1_zadanie2.dll
+D:\Лабы Практика\День1\Day1_zadanie2\obj\Debug\net10.0\refint\Day1_zadanie2.dll
+D:\Лабы Практика\День1\Day1_zadanie2\obj\Debug\net10.0\Day1_zadanie2.pdb
+D:\Лабы Практика\День1\Day1_zadanie2\obj\Debug\net10.0\Day1_zadanie2.genruntimeconfig.cache
+D:\Лабы Практика\День1\Day1_zadanie2\obj\Debug\net10.0\ref\Day1_zadanie2.dll

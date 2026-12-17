@@ -1,0 +1,15 @@
+D:\Лабы УПП\Day6\Day6\bin\Debug\net10.0\Day6.exe
+D:\Лабы УПП\Day6\Day6\bin\Debug\net10.0\Day6.deps.json
+D:\Лабы УПП\Day6\Day6\bin\Debug\net10.0\Day6.runtimeconfig.json
+D:\Лабы УПП\Day6\Day6\bin\Debug\net10.0\Day6.dll
+D:\Лабы УПП\Day6\Day6\bin\Debug\net10.0\Day6.pdb
+D:\Лабы УПП\Day6\Day6\obj\Debug\net10.0\Day6.GeneratedMSBuildEditorConfig.editorconfig
+D:\Лабы УПП\Day6\Day6\obj\Debug\net10.0\Day6.AssemblyInfoInputs.cache
+D:\Лабы УПП\Day6\Day6\obj\Debug\net10.0\Day6.AssemblyInfo.cs
+D:\Лабы УПП\Day6\Day6\obj\Debug\net10.0\Day6.csproj.CoreCompileInputs.cache
+D:\Лабы УПП\Day6\Day6\obj\Debug\net10.0\Day6.dll
+D:\Лабы УПП\Day6\Day6\obj\Debug\net10.0\refint\Day6.dll
+D:\Лабы УПП\Day6\Day6\obj\Debug\net10.0\Day6.pdb
+D:\Лабы УПП\Day6\Day6\obj\Debug\net10.0\Day6.genruntimeconfig.cache
+D:\Лабы УПП\Day6\Day6\obj\Debug\net10.0\ref\Day6.dll
+D:\Лабы УПП\Day6\Day6\obj\Debug\net10.0\Day6.csproj.Up2Date

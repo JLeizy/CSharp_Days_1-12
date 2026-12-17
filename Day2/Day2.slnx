@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="Day2_zadanie1/Day2_zadanie1.csproj" Id="709f860a-7d8b-453f-933f-90c1a7fd94df" />
+  <Project Path="Day2_zadanie2/Day2_zadanie2.csproj" Id="3658de8e-a92a-4052-85e7-500303275193" />
+  <Project Path="Day2_zadanie3/Day2_zadanie3.csproj" Id="9434bc01-2723-4ec0-adde-20ceeb6e3e2a" />
+  <Project Path="Day2_zadanie4/Day2_zadanie4.csproj" Id="150eef77-83c8-4c86-a55e-459dd18da43f" />
+  <Project Path="Day2_zadanie5/Day2_zadanie5.csproj" Id="ba63de41-455a-4596-bd0f-8bf355a6f1b4" />
+  <Project Path="Day2_zadanie6/Day2_zadanie6.csproj" Id="d3587e0e-414e-4340-abac-e53c10430cf2" />
+  <Project Path="Day2_zadanie7/Day2_zadanie7.csproj" Id="67c5c199-e060-4d8d-9d36-506475edcb7b" />
+  <Project Path="Day2_zadanie8/Day2_zadanie8.csproj" Id="e680ed0b-616a-44f0-ac13-fcdb879de404" />
+</Solution>

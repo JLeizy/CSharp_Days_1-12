@@ -1,0 +1,15 @@
+D:\Лабы УПП\Day2\Day1\Day2_zadanie3\bin\Debug\net10.0\Day2_zadanie3.exe
+D:\Лабы УПП\Day2\Day1\Day2_zadanie3\bin\Debug\net10.0\Day2_zadanie3.deps.json
+D:\Лабы УПП\Day2\Day1\Day2_zadanie3\bin\Debug\net10.0\Day2_zadanie3.runtimeconfig.json
+D:\Лабы УПП\Day2\Day1\Day2_zadanie3\bin\Debug\net10.0\Day2_zadanie3.dll
+D:\Лабы УПП\Day2\Day1\Day2_zadanie3\bin\Debug\net10.0\Day2_zadanie3.pdb
+D:\Лабы УПП\Day2\Day1\Day2_zadanie3\obj\Debug\net10.0\Day2_zadanie3.GeneratedMSBuildEditorConfig.editorconfig
+D:\Лабы УПП\Day2\Day1\Day2_zadanie3\obj\Debug\net10.0\Day2_zadanie3.AssemblyInfoInputs.cache
+D:\Лабы УПП\Day2\Day1\Day2_zadanie3\obj\Debug\net10.0\Day2_zadanie3.AssemblyInfo.cs
+D:\Лабы УПП\Day2\Day1\Day2_zadanie3\obj\Debug\net10.0\Day2_zadanie3.csproj.CoreCompileInputs.cache
+D:\Лабы УПП\Day2\Day1\Day2_zadanie3\obj\Debug\net10.0\Day2_zadanie3.dll
+D:\Лабы УПП\Day2\Day1\Day2_zadanie3\obj\Debug\net10.0\refint\Day2_zadanie3.dll
+D:\Лабы УПП\Day2\Day1\Day2_zadanie3\obj\Debug\net10.0\Day2_zadanie3.pdb
+D:\Лабы УПП\Day2\Day1\Day2_zadanie3\obj\Debug\net10.0\Day2_zadanie3.genruntimeconfig.cache
+D:\Лабы УПП\Day2\Day1\Day2_zadanie3\obj\Debug\net10.0\ref\Day2_zadanie3.dll
+D:\Лабы УПП\Day2\Day1\Day2_zadanie3\obj\Debug\net10.0\Day2_zad.836880AA.Up2Date

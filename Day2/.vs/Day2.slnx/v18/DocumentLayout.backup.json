@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E680ED0B-616A-44F0-AC13-FCDB879DE404}|Day2_zadanie8\\Day2_zadanie8.csproj|d:\\\u043B\u0430\u0431\u044B \u0443\u043F\u043F\\day2\\day2_zadanie8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E680ED0B-616A-44F0-AC13-FCDB879DE404}|Day2_zadanie8\\Day2_zadanie8.csproj|solutionrelative:day2_zadanie8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day2\\Day2_zadanie8\\Program.cs",
+              "RelativeDocumentMoniker": "Day2_zadanie8\\Program.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day2\\Day2_zadanie8\\Program.cs",
+              "RelativeToolTip": "Day2_zadanie8\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T05:39:32.252Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

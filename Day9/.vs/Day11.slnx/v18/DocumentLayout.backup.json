@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|d:\\\u043B\u0430\u0431\u044B \u0443\u043F\u043F\\day9\\day11_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|solutionrelative:day11_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|d:\\\u043B\u0430\u0431\u044B \u0443\u043F\u043F\\day9\\day11_2\\evextendedwarranty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|solutionrelative:day11_2\\evextendedwarranty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|d:\\\u043B\u0430\u0431\u044B \u0443\u043F\u043F\\day9\\day11_2\\standardwarranty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|solutionrelative:day11_2\\standardwarranty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|d:\\\u043B\u0430\u0431\u044B \u0443\u043F\u043F\\day9\\day11_2\\warranty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|solutionrelative:day11_2\\warranty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|d:\\\u043B\u0430\u0431\u044B \u0443\u043F\u043F\\day9\\day11_2\\sedan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|solutionrelative:day11_2\\sedan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|d:\\\u043B\u0430\u0431\u044B \u0443\u043F\u043F\\day9\\day11_2\\electriccar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|solutionrelative:day11_2\\electriccar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|d:\\\u043B\u0430\u0431\u044B \u0443\u043F\u043F\\day9\\day11_2\\suv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|solutionrelative:day11_2\\suv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|d:\\\u043B\u0430\u0431\u044B \u0443\u043F\u043F\\day9\\day11_2\\vechicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{550283DB-D8C0-478C-8188-25F07ADB0DAA}|Day11_2\\Day12_2.csproj|solutionrelative:day11_2\\vechicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\Program.cs",
+              "RelativeDocumentMoniker": "Day11_2\\Program.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\Program.cs",
+              "RelativeToolTip": "Day11_2\\Program.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAswGMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T18:16:56.635Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EVExtendedWarranty.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\EVExtendedWarranty.cs",
+              "RelativeDocumentMoniker": "Day11_2\\EVExtendedWarranty.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\EVExtendedWarranty.cs",
+              "RelativeToolTip": "Day11_2\\EVExtendedWarranty.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA5wB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T18:16:09.545Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StandardWarranty.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\StandardWarranty.cs",
+              "RelativeDocumentMoniker": "Day11_2\\StandardWarranty.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\StandardWarranty.cs",
+              "RelativeToolTip": "Day11_2\\StandardWarranty.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA5wBgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T18:15:58.478Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Warranty.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\Warranty.cs",
+              "RelativeDocumentMoniker": "Day11_2\\Warranty.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\Warranty.cs",
+              "RelativeToolTip": "Day11_2\\Warranty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T18:15:48.006Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Sedan.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\Sedan.cs",
+              "RelativeDocumentMoniker": "Day11_2\\Sedan.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\Sedan.cs",
+              "RelativeToolTip": "Day11_2\\Sedan.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA3wCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T18:15:37.362Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ElectricCar.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\ElectricCar.cs",
+              "RelativeDocumentMoniker": "Day11_2\\ElectricCar.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\ElectricCar.cs",
+              "RelativeToolTip": "Day11_2\\ElectricCar.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwDMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T18:15:23.928Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SUV.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\SUV.cs",
+              "RelativeDocumentMoniker": "Day11_2\\SUV.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\SUV.cs",
+              "RelativeToolTip": "Day11_2\\SUV.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T18:15:11.399Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Vechicle.cs",
+              "DocumentMoniker": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\Vechicle.cs",
+              "RelativeDocumentMoniker": "Day11_2\\Vechicle.cs",
+              "ToolTip": "D:\\\u041B\u0430\u0431\u044B \u0423\u041F\u041F\\Day9\\Day11_2\\Vechicle.cs",
+              "RelativeToolTip": "Day11_2\\Vechicle.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAYwFEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T18:14:57.735Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
